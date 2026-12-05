@@ -1,12 +1,25 @@
-## Внеучебные проекты
+<div align="center">
 
-| Проект | Описание |
-| --- | --- |
-| [glitchOS](https://github.com/cfifBOOM/glitchOS) | Экспериментальная Android-прошивка на базе LineageOS с интерактивной помощницей. |
-| [NullAds](https://github.com/cfifBOOM/nullads) | Системный блокировщик рекламы, трекеров и телеметрии на Android. |
-| [vpn-sub](https://github.com/cfifBOOM/vpn-sub) | Автоматический сбор и фильтрация открытых VPN-подписок. |
+# cfifBOOM
 
-## Учебные проекты
+**Кастомный Android · сетевые инструменты · небольшие утилиты**
+
+</div>
+
+## Что я делаю
+
+- **[glitchOS](https://github.com/cfifBOOM/glitchOS)** — экспериментальная прошивка для OnePlus 6T на базе LineageOS. Контур, собственный домашний экран, и интерактивная помощница.
+- **[NullAds](https://github.com/cfifBOOM/nullads)** — системный блокировщик рекламы, трекеров и телеметрии для Android.
+- **[vpn-sub](https://github.com/cfifBOOM/vpn-sub)** — автоматический сбор и фильтрация открытых VPN-подписок.
+
+## Из учебных работ
+
+- **[Student Disks](https://github.com/cfifBOOM/student-disks)** — поиск и проверка файлов на общих дисках: фильтры, отчёты и веб-интерфейс.
+- **[Office Equipment](https://github.com/cfifBOOM/kursovaya)** — учёт оборудования на Spring Boot с авторизацией и базой H2.
+- **[ORBIT](https://github.com/cfifBOOM/ORBIT)** — учебный интернет-магазин на Flask и SQLite.
+
+<details>
+<summary>Все учебные проекты</summary>
 
 | Проект | Описание |
 | --- | --- |
@@ -21,3 +34,5 @@
 | [Java Task Manager](https://github.com/cfifBOOM/practic2) | Консольный список задач на Java. |
 | [Age Service Tests](https://github.com/cfifBOOM/practic3) | Сервис возрастных категорий и модульные тесты на JUnit 5. |
 | [Java Age Classifier](https://github.com/cfifBOOM/firstjavaproject) | Определение возрастной категории на Java. |
+
+</details>
