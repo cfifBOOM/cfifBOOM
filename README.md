@@ -8,7 +8,7 @@
 
 ## Что я делаю
 
-- **[glitchOS](https://github.com/cfifBOOM/glitchOS)** — экспериментальная прошивка для OnePlus 6T на базе LineageOS. Контур, собственный домашний экран, и интерактивная помощница.
+- **[MintGlitchØS](https://github.com/cfifBOOM/glitchOS)** (MintGlitchOS) — экспериментальная прошивка для OnePlus 6T на базе LineageOS. Контур, собственный домашний экран, и интерактивная помощница.
 - **[NullAds](https://github.com/cfifBOOM/nullads)** — системный блокировщик рекламы, трекеров и телеметрии для Android.
 - **[vpn-sub](https://github.com/cfifBOOM/vpn-sub)** — автоматический сбор и фильтрация открытых VPN-подписок.
 
